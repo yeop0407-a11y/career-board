@@ -1,8 +1,19 @@
 /* 자동 생성 파일 — fetch_rss.py 실행 시 갱신됩니다. 직접 수정하지 마세요. */
 window.POSTS_DATA = {
-  "updated": "2026-12-03T23:28:24.500637+00:00",
+  "updated": "2026-12-04T12:43:39.105038+00:00",
   "count": 50,
   "posts": [
+    {
+      "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1490660/artclView.do?layout=unknown",
+      "title": "[학생성공개발원] ㈜한텍 경영관리부(재무·회계) 추천채용 안내(~12/10)",
+      "link": "https://biz.pusan.ac.kr/bbs/biz/1093/1490660/artclView.do?layout=unknown",
+      "date": "2026-12-04",
+      "source": "경영학과 취업게시판",
+      "description": "학생성공개발원에서 ㈜한텍 경영관리부(재무 회계) 추천채용을 아래와 같이 알려드립니다.1. 기업소개- 울산광역시 울주군에 소재한 후성그룹 계열의 화공기기 및 저장탱크 설계 제작 전문기업- 1998년 설립된 코스닥 상장기업으로, 열교환기 압력용기 등 화공기기와 초저온가스 수소 암모니아 저장탱크 관련 사업 영위2. 근무조건모집분야근무형태근무시간근무지연봉경영관리부 관리팀(재무 회계)정규직(평일)08:00~17:00울산광역시 울주군3,890만 원 이상※ ㈜한텍 홈페이지: https://hantechltd.com※ 성과금 지급(100~300%",
+      "category": "recommended",
+      "categoryName": "추천채용",
+      "color": "#DC2626"
+    },
     {
       "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1490330/artclView.do?layout=unknown",
       "title": "[학생성공개발원] 주식회사 코엔텍 추천채용 안내(~12/9)",
@@ -538,17 +549,6 @@ window.POSTS_DATA = {
       "date": "2026-09-21",
       "source": "경영학과 취업게시판",
       "description": "학생성공개발원에서 ㈜에스엠지아이(SMGI) 추천채용을 아래와 같이 알려드립니다.1. 기업소개- 부산에 연구개발(R D) 센터를 둔 제조기업으로, 가스 석유 및 에너지 산업을 위한 솔루션을 제공하는 기업- 국내 유일의 무용접(Seamless) 샘플링 실린더 제조사로, 고압가스용기 및 전자 조선 관련 부품 등을 생산2. 근무조건모집분야근무형태근무시간근무지연봉해외영업, 관리 회계, 품질, 설계정규직(수습기간 3개월)(평일)09:30~18:00부산광역시 강서구3,400~3,450만원※ 직무별 상이※ 성과급 별도 지급※ ㈜에스엠지아이(SMG",
-      "category": "recommended",
-      "categoryName": "추천채용",
-      "color": "#DC2626"
-    },
-    {
-      "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1463670/artclView.do?layout=unknown",
-      "title": "[학생성공개발원] (주)포스뱅크 추천채용 안내(~10/1)",
-      "link": "https://biz.pusan.ac.kr/bbs/biz/1093/1463670/artclView.do?layout=unknown",
-      "date": "2026-09-21",
-      "source": "경영학과 취업게시판",
-      "description": "학생성공개발원에서 (주)포스뱅크 추천채용을 아래와 같이 알려드립니다.1. 기업소개- POS(Point of Sale), KIOSK 등 무인 결제 관련 하드웨어를 개발 제조하고 관련 소프트웨어를 개발하여 매장 운영의 효율성과 편의성을 높이는 다양한 솔루션을 제공하는 기업- 국내 자체 생산시설을 기반으로 POS KIOSK Self Checkout IoT 제품 등을 생산하고 있으며, 전 세계 80개국에 글로벌 네트워크를 구축하여 사업을 전개- 2024년 코스닥에 상장하였으며, 최근 로봇 분야 자회사 설립 등을 통해 서빙 청소로봇 등으로",
       "category": "recommended",
       "categoryName": "추천채용",
       "color": "#DC2626"
