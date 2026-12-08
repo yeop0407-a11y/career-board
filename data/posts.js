@@ -1,8 +1,41 @@
 /* 자동 생성 파일 — fetch_rss.py 실행 시 갱신됩니다. 직접 수정하지 마세요. */
 window.POSTS_DATA = {
-  "updated": "2026-12-07T05:56:03.673654+00:00",
+  "updated": "2026-12-08T09:37:36.018450+00:00",
   "count": 50,
   "posts": [
+    {
+      "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1490889/artclView.do?layout=unknown",
+      "title": "[학생성공개발원] ㈜클래스101 추천채용 안내(~12/20)",
+      "link": "https://biz.pusan.ac.kr/bbs/biz/1093/1490889/artclView.do?layout=unknown",
+      "date": "2026-12-08",
+      "source": "경영학과 취업게시판",
+      "description": "학생성공개발원에서 ㈜클래스101 신입사원 추천채용을 아래와 같이 알려드립니다.1. 기업소개- 크리에이터와 함께 온라인 클래스 및 교육 콘텐츠를 기획 판매하는 온라인 교육 플랫폼 전문기업- 온라인 교육 콘텐츠, 그룹 컨설팅형 프로그램, 크리에이터 콘텐츠 상품 개발 및 플랫폼 운영 등 다양한 사업 영위2. 근무조건모집분야근무형태근무시간근무지연봉Business팀비즈니스 빌더(BD)정규직 전환형 인턴주 5일, 완전선택적 근로시간제(출퇴근 자율)서울특별시 강남구3,600만 원 이상※ 정규직　전환　시※ ㈜클래스101 홈페이지: https://",
+      "category": "recommended",
+      "categoryName": "추천채용",
+      "color": "#DC2626"
+    },
+    {
+      "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1490862/artclView.do?layout=unknown",
+      "title": "[학생성공개발원] (주)인앤컴 추천채용 안내(~12/29)",
+      "link": "https://biz.pusan.ac.kr/bbs/biz/1093/1490862/artclView.do?layout=unknown",
+      "date": "2026-12-08",
+      "source": "경영학과 취업게시판",
+      "description": "학생성공개발원에서 ㈜인앤컴 신입사원 추천채용을 아래와 같이 알려드립니다.1. 기업소개- 기업 홍보관 운영 및 교육서비스 등을 제공하는 사업시설관리 및 서비스 전문기업- 국 영어 도슨트 등 기업 홍보 및 고객서비스 관련 업무 수행2. 근무조건모집분야근무형태근무시간근무지연봉홍보관 국 영어 도슨트정규직 (수습기간 3개월)(평일)08:00~17:00경상북도 구미시(삼성전자 구미사업장)3,８00만 원※ ㈜인앤컴 홈페이지: https://www.globalpnc.com※ 구미 대구 지역 출퇴근 셔틀버스 이용 가능 문구 추가※ 세부 근무조건은",
+      "category": "recommended",
+      "categoryName": "추천채용",
+      "color": "#DC2626"
+    },
+    {
+      "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1490848/artclView.do?layout=unknown",
+      "title": "[학생성공개발원] (주)디알액시온 2차 추천채용 안내(~12/20)",
+      "link": "https://biz.pusan.ac.kr/bbs/biz/1093/1490848/artclView.do?layout=unknown",
+      "date": "2026-12-08",
+      "source": "경영학과 취업게시판",
+      "description": "학생성공개발원에서 ㈜디알액시온 신입사원 추천채용과 관련하여 2차 모집을 아래와 같이 안내하오니, 많은 관심바랍니다.1. 기업소개- 1979년 대림기업을 시작으로 자동차 엔진 핵심 부품을 생산해 온 자동차 부품 제조 전문기업- 알루미늄 다이캐스팅 및 정밀 가공 기술을 기반으로 실린더헤드, 모터하우징 등 자동차 핵심 부품을 생산하여 국내외 완성차 및 자동차 부품 업체에 공급2. 근무조건모집분야근무형태근무시간근무지연봉구매팀정규직(평일)08:00~17:00부산광역시기장군 정관읍4,279만 원※ ㈜디알액시온 홈페이지: http://www.d",
+      "category": "recommended",
+      "categoryName": "추천채용",
+      "color": "#DC2626"
+    },
     {
       "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1490660/artclView.do?layout=unknown",
       "title": "[학생성공개발원] ㈜한텍 경영관리부(재무·회계) 추천채용 안내(~12/10)",
@@ -519,39 +552,6 @@ window.POSTS_DATA = {
       "category": "recruitment",
       "categoryName": "일반채용",
       "color": "#16A34A"
-    },
-    {
-      "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1463678/artclView.do?layout=unknown",
-      "title": "[학생성공개발원] JB주식회사(구 중부도시가스) 추천채용 안내(~10/1)",
-      "link": "https://biz.pusan.ac.kr/bbs/biz/1093/1463678/artclView.do?layout=unknown",
-      "date": "2026-09-21",
-      "source": "경영학과 취업게시판",
-      "description": "학생성공개발원에서 JB주식회사(구 중부도시가스) 추천채용을 아래와 같이 알려드립니다.1. 기업소개- 천안, 아산 등 충남 9개 시 군 및 세종특별자치시에 도시가스를 공급하는 에너지 기업- 도시가스 사업을 기반으로 종합에너지, 태양광, CES 및 열 사업 등으로 사업영역을 확대하고 있는 기업2. 근무조건모집분야근무형태근무시간근무지연봉도시가스 안전관리정규직(신입)(평일)09:00~18:00※시차출퇴근제 운영천안, 아산, 세종 등 당사 공급권역4,600만원 이상※식대 성과급 별도세무 회계AI(인공지능)※ JB주식회사(구 중부도시가스) 홈",
-      "category": "recommended",
-      "categoryName": "추천채용",
-      "color": "#DC2626"
-    },
-    {
-      "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1463675/artclView.do?layout=unknown",
-      "title": "[학생성공개발원] TKG에코머티리얼 추천채용 안내(~10/2)",
-      "link": "https://biz.pusan.ac.kr/bbs/biz/1093/1463675/artclView.do?layout=unknown",
-      "date": "2026-09-21",
-      "source": "경영학과 취업게시판",
-      "description": "학생성공개발원에서 TKG에코머티리얼 추천채용을 아래와 같이 알려드립니다.1. 기업소개- TKG그룹 계열의 종합 소재기업으로, 섬유 및 합성피혁(PU Synthetic Leather) 분야의 기술력을 기반으로 스포츠슈즈용 소재, 자동차 내장재, 산업자재용 소재 등을 개발 생산하는 기업- Nike, adidas, New Balance, ASICS 등 글로벌 스포츠 브랜드에 스포츠슈즈용 합성피혁 및 기능성 소재를 공급하고 있으며, 자동차 시트 도어트림 천장재 등 자동차 내장재 분야에도 다양한 제품을 공급- 부산 녹산공단에서 경남 양산으로",
-      "category": "recommended",
-      "categoryName": "추천채용",
-      "color": "#DC2626"
-    },
-    {
-      "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1463673/artclView.do?layout=unknown",
-      "title": "[학생성공개발원] (주)에스엠지아이(SMGI) 추천채용 안내(~9/28)",
-      "link": "https://biz.pusan.ac.kr/bbs/biz/1093/1463673/artclView.do?layout=unknown",
-      "date": "2026-09-21",
-      "source": "경영학과 취업게시판",
-      "description": "학생성공개발원에서 ㈜에스엠지아이(SMGI) 추천채용을 아래와 같이 알려드립니다.1. 기업소개- 부산에 연구개발(R D) 센터를 둔 제조기업으로, 가스 석유 및 에너지 산업을 위한 솔루션을 제공하는 기업- 국내 유일의 무용접(Seamless) 샘플링 실린더 제조사로, 고압가스용기 및 전자 조선 관련 부품 등을 생산2. 근무조건모집분야근무형태근무시간근무지연봉해외영업, 관리 회계, 품질, 설계정규직(수습기간 3개월)(평일)09:30~18:00부산광역시 강서구3,400~3,450만원※ 직무별 상이※ 성과급 별도 지급※ ㈜에스엠지아이(SMG",
-      "category": "recommended",
-      "categoryName": "추천채용",
-      "color": "#DC2626"
     }
   ]
 };
