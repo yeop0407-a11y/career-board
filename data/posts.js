@@ -1,8 +1,19 @@
 /* 자동 생성 파일 — fetch_rss.py 실행 시 갱신됩니다. 직접 수정하지 마세요. */
 window.POSTS_DATA = {
-  "updated": "2026-12-15T18:04:05.816300+00:00",
+  "updated": "2026-12-16T10:53:48.036975+00:00",
   "count": 50,
   "posts": [
+    {
+      "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1494264/artclView.do?layout=unknown",
+      "title": "[경남앵커사업단] 자체직원(전임연구원, 사무원) 채용 안내(~12/21)",
+      "link": "https://biz.pusan.ac.kr/bbs/biz/1093/1494264/artclView.do?layout=unknown",
+      "date": "2026-12-16",
+      "source": "경영학과 취업게시판",
+      "description": "경남앵커사업단(밀양/양산앵커본부)의 원활한 운영을 위해 자체직원(전임연구원, 사무원)을 다음과 같이 채용하고자 하오니, 많은 관심과 지원바랍니다. 1. 채용분야 및 인원채용분야인원근무예정부서담당 업무사무원1명경남앵커사업단밀양앵커본부 지역성장 인재양성체계(앵커) 세부과제 추진 업무 사업예산 집행 및 운영 기타 지정하는 업무 등전임연구원1명경남앵커사업단양산앵커본부 지역성장 인재양성체계(앵커) 계획 수립 및 성과관리 등 사업 운영 사업 예산 집행 및 운영 자체평가 및 위원회 운영 특성화분야(치/의생명공학) 비교과 프로그램 운",
+      "category": "recruitment",
+      "categoryName": "일반채용",
+      "color": "#16A34A"
+    },
     {
       "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1490889/artclView.do?layout=unknown",
       "title": "[학생성공개발원] ㈜클래스101 추천채용 안내(~12/20)",
@@ -104,7 +115,7 @@ window.POSTS_DATA = {
     },
     {
       "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1474972/artclView.do?layout=unknown",
-      "title": "[경남 앵커사업단] 자체직원(계약교수, 전임연구원, 사무원) 채용 안내(~11/29)",
+      "title": "[경남앵커사업단] 자체직원(계약교수, 전임연구원, 사무원) 채용 안내(~11/29)",
       "link": "https://biz.pusan.ac.kr/bbs/biz/1093/1474972/artclView.do?layout=unknown",
       "date": "2026-11-25",
       "source": "경영학과 취업게시판",
@@ -538,17 +549,6 @@ window.POSTS_DATA = {
       "date": "2026-09-21",
       "source": "경영학과 취업게시판",
       "description": "한솔그룹 채용 사이트(https://careerhansol.com/)",
-      "category": "recruitment",
-      "categoryName": "일반채용",
-      "color": "#16A34A"
-    },
-    {
-      "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1463735/artclView.do?layout=unknown",
-      "title": "[NH투자증권] 2026년 하반기 신입사원 채용 안내(~9/28)",
-      "link": "https://biz.pusan.ac.kr/bbs/biz/1093/1463735/artclView.do?layout=unknown",
-      "date": "2026-09-21",
-      "source": "경영학과 취업게시판",
-      "description": "- 지원방법: NH투자증권 채용홈페이지 접수 (https://nhqv.recruiter.co.kr)",
       "category": "recruitment",
       "categoryName": "일반채용",
       "color": "#16A34A"
