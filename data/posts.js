@@ -1,8 +1,19 @@
 /* 자동 생성 파일 — fetch_rss.py 실행 시 갱신됩니다. 직접 수정하지 마세요. */
 window.POSTS_DATA = {
-  "updated": "2026-12-23T04:37:20.870947+00:00",
+  "updated": "2026-12-24T04:42:28.369481+00:00",
   "count": 50,
   "posts": [
+    {
+      "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1495103/artclView.do?layout=unknown",
+      "title": "[주택도시보증공사] 2027년 상반기 체험형 청년인턴 채용공고(~12/31)",
+      "link": "https://biz.pusan.ac.kr/bbs/biz/1093/1495103/artclView.do?layout=unknown",
+      "date": "2026-12-24",
+      "source": "경영학과 취업게시판",
+      "description": "주택도시보증공사 2027년 상반기 체험형 청년인턴 채용 관련하여 아래와 같이 안내드립니다. 마감기한: ~2026. 12. 31.(목) 14:00까지- 기업홈페이지 http://www.khug.or.kr/ - 공고URL https://job.career.co.kr/recruit/view/22262825",
+      "category": "recruitment",
+      "categoryName": "일반채용",
+      "color": "#16A34A"
+    },
     {
       "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1494264/artclView.do?layout=unknown",
       "title": "[경남앵커사업단] 자체직원(전임연구원, 사무원) 채용 안내(~12/21)",
@@ -541,17 +552,6 @@ window.POSTS_DATA = {
       "category": "other",
       "categoryName": "기타",
       "color": "#6B7280"
-    },
-    {
-      "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1463762/artclView.do?layout=unknown",
-      "title": "[한솔그룹] 2026 하반기 신입사원 공개채용 안내(~10/11)",
-      "link": "https://biz.pusan.ac.kr/bbs/biz/1093/1463762/artclView.do?layout=unknown",
-      "date": "2026-09-21",
-      "source": "경영학과 취업게시판",
-      "description": "한솔그룹 채용 사이트(https://careerhansol.com/)",
-      "category": "recruitment",
-      "categoryName": "일반채용",
-      "color": "#16A34A"
     }
   ]
 };
