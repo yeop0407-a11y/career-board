@@ -1,8 +1,19 @@
 /* 자동 생성 파일 — fetch_rss.py 실행 시 갱신됩니다. 직접 수정하지 마세요. */
 window.POSTS_DATA = {
-  "updated": "2026-12-29T05:45:17.346430+00:00",
+  "updated": "2026-12-30T04:45:20.158220+00:00",
   "count": 50,
   "posts": [
+    {
+      "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1495344/artclView.do?layout=unknown",
+      "title": "대학원생 Career Boost Camp 연구직 취업 실전 캠프",
+      "link": "https://biz.pusan.ac.kr/bbs/biz/1093/1495344/artclView.do?layout=unknown",
+      "date": "2026-12-29",
+      "source": "경영학과 취업게시판",
+      "description": "",
+      "category": "other",
+      "categoryName": "기타",
+      "color": "#6B7280"
+    },
     {
       "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1495194/artclView.do?layout=unknown",
       "title": "[학생성공개발원] ㈜이카운트 추천채용 안내(~12/29)",
@@ -541,17 +552,6 @@ window.POSTS_DATA = {
       "category": "recommended",
       "categoryName": "추천채용",
       "color": "#DC2626"
-    },
-    {
-      "id": "https://biz.pusan.ac.kr/bbs/biz/1093/1463938/artclView.do?layout=unknown",
-      "title": "학생성공개발원 현장실습지원센터 사무원(육아휴직대체) 채용 안내",
-      "link": "https://biz.pusan.ac.kr/bbs/biz/1093/1463938/artclView.do?layout=unknown",
-      "date": "2026-09-23",
-      "source": "경영학과 취업게시판",
-      "description": "우리 대학 학생성공개발원 현장실습지원센터의 원활한 운영을 위하여 센터에서 근무할 사무원(육아휴직대체)을 공개채용합니다.1. 채용분야 및 인원분야인원근무부서담당 업무사무원(육아휴직대체)1명부산대학교 학생성공개발원현장실습지원센터○ 국내 외 현장실습학기제 실무 담당○ 현장실습학기제 교육과정 운영 및 학점처리, 참여기업 및 학생 지원 업무○ 현장실습지원센터 온라인시스템 관리 등○ 기타 현장실습지원센터 업무 분장에 따름2. 응시자격- 학사학위 이상 취득자 및 채용일(2026. 10. 16. 예정) 이전 취득 예정자- 대학원 재학생의 경우 주",
-      "category": "recruitment",
-      "categoryName": "일반채용",
-      "color": "#16A34A"
     }
   ]
 };
